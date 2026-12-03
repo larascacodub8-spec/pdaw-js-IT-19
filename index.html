@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firma Strălucire</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container" id="formular">
+        <h1>Firma Strălucire</h1>
+        <p>Comandă o curățenie generală</p>
+
+        <form id="form">
+
+            <label for="nume">Nume:</label>
+            <input type="text" id="nume">
+            <span class="error-message" id="eroareNume">
+                Numele trebuie să aibă cel puțin 3 litere
+            </span>
+
+            <label for="adresa">Adresa:</label>
+            <input type="text" id="adresa">
+            <span class="error-message" id="eroareAdresa">
+                Adresa trebuie să aibă cel puțin 10 caractere
+            </span>
+
+            <label for="suprafata">Suprafața, m²:</label>
+            <input type="text" id="suprafata">
+            <span class="error-message" id="eroareSuprafata">
+                Curățăm între 20 și 300 m²
+            </span>
+
+            <div class="checkbox">
+                <input type="checkbox" id="acord">
+                <label for="acord">Sunt de acord cu regulile</label>
+            </div>
+
+            <button type="submit" id="comanda" disabled>
+                Comandă
+            </button>
+
+        </form>
+    </div>
+
+    <div class="container rezultat" id="rezultat">
+        <h1>Comandă confirmată!</h1>
+        <p id="mesajSucces"></p>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
